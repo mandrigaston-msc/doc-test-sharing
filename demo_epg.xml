@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="MSV-IPTV-Demo-Generator">
+
+  <channel id="cine.premier.demo">
+    <display-name lang="es">Cine Premier</display-name>
+    <icon src="https://dummyimage.com/200x200/0f172a/38bdf8.png&amp;text=CINE+1" />
+  </channel>
+
+  <channel id="cine.cultura.demo">
+    <display-name lang="es">Estudio Abierto Cine</display-name>
+    <icon src="https://dummyimage.com/200x200/1e293b/facc15.png&amp;text=STUDIO" />
+  </channel>
+
+  <channel id="musica.mix.demo">
+    <display-name lang="es">Mix Música TV</display-name>
+    <icon src="https://dummyimage.com/200x200/1e1b4b/34d399.png&amp;text=MIX+TV" />
+  </channel>
+
+  <channel id="musica.pulso.demo">
+    <display-name lang="es">Pulso Sonoro HD</display-name>
+    <icon src="https://dummyimage.com/200x200/064e3b/a7f3d0.png&amp;text=PULSO" />
+  </channel>
+
+  <channel id="deportes.fuerza.demo">
+    <display-name lang="es">Fuerza Sports</display-name>
+    <icon src="https://dummyimage.com/200x200/172554/60a5fa.png&amp;text=FUERZA" />
+  </channel>
+
+  <channel id="deportes.extremo.demo">
+    <display-name lang="es">Arena Total</display-name>
+    <icon src="https://dummyimage.com/200x200/451a03/fbbf24.png&amp;text=ARENA" />
+  </channel>
+
+  <channel id="noticias.mundo.demo">
+    <display-name lang="es">Mundo Visión Noticias</display-name>
+    <icon src="https://dummyimage.com/200x200/0f172a/a78bfa.png&amp;text=MUNDO+TV" />
+  </channel>
+
+  <channel id="noticias.crónica.demo">
+    <display-name lang="es">Red Central 24</display-name>
+    <icon src="https://dummyimage.com/200x200/1e293b/f87171.png&amp;text=RED+24" />
+  </channel>
+
+  <!-- CINE -->
+  <programme start="20261201170000 -0300" stop="20261201190000 -0300" channel="cine.premier.demo">
+    <title lang="es">Especial Estrenos: Horizonte Digital</title>
+    <desc lang="es">Ciclo de cine independiente y producciones de ciencia ficción en alta definición.</desc>
+    <category lang="es">Cine</category>
+  </programme>
+  <programme start="20261201190000 -0300" stop="20261201210000 -0300" channel="cine.premier.demo">
+    <title lang="es">Noche de Suspenso: Última Señal</title>
+    <desc lang="es">Largometraje de misterio con análisis posterior en estudio.</desc>
+    <category lang="es">Cine</category>
+  </programme>
+
+  <programme start="20261201173000 -0300" stop="20261201193000 -0300" channel="cine.cultura.demo">
+    <title lang="es">Cortos Abiertos: Miradas del Sur</title>
+    <desc lang="es">Selección de cortometrajes creativos y animación digital.</desc>
+    <category lang="es">Cine</category>
+  </programme>
+  <programme start="20261201193000 -0300" stop="20261201213000 -0300" channel="cine.cultura.demo">
+    <title lang="es">Clásicos Restaurados: Ruta 9</title>
+    <desc lang="es">Proyección especial con comentarios técnicos del equipo de restauración.</desc>
+    <category lang="es">Cine</category>
+  </programme>
+
+  <!-- MUSICA -->
+  <programme start="20261201170000 -0300" stop="20261201183000 -0300" channel="musica.mix.demo">
+    <title lang="es">Sesiones en Vivo: Groove &amp; Beats</title>
+    <desc lang="es">Selección musical continua con mezclas en vivo y videoclips.</desc>
+    <category lang="es">Música</category>
+  </programme>
+  <programme start="20261201183000 -0300" stop="20261201203000 -0300" channel="musica.mix.demo">
+    <title lang="es">Top Frecuencia: Novedades de la Semana</title>
+    <desc lang="es">Repaso de lanzamientos independientes y electrónica suave.</desc>
+    <category lang="es">Música</category>
+  </programme>
+
+  <programme start="20261201173000 -0300" stop="20261201190000 -0300" channel="musica.pulso.demo">
+    <title lang="es">Chillout &amp; Synthwave</title>
+    <desc lang="es">Ambiente sonoro relajado para la tarde y el atardecer.</desc>
+    <category lang="es">Música</category>
+  </programme>
+  <programme start="20261201190000 -0300" stop="20261201210000 -0300" channel="musica.pulso.demo">
+    <title lang="es">Acústicos de Estudio</title>
+    <desc lang="es">Presentaciones íntimas en formato acústico.</desc>
+    <category lang="es">Música</category>
+  </programme>
+
+  <!-- DEPORTES -->
+  <programme start="20261201170000 -0300" stop="20261201190000 -0300" channel="deportes.fuerza.demo">
+    <title lang="es">Fuerza Total: Previa y Análisis</title>
+    <desc lang="es">Estadísticas, jugadas destacadas y cobertura de torneos regionales.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261201190000 -0300" stop="20261201210000 -0300" channel="deportes.fuerza.demo">
+    <title lang="es">Debate Deportivo: Zona de Juego</title>
+    <desc lang="es">Mesa de análisis con repaso de resultados y agenda del fin de semana.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+
+  <programme start="20261201173000 -0300" stop="20261201193000 -0300" channel="deportes.extremo.demo">
+    <title lang="es">Pista y Motor: Resumen de Etapas</title>
+    <desc lang="es">Lo mejor del ciclismo, atletismo y deportes de velocidad.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+  <programme start="20261201193000 -0300" stop="20261201213000 -0300" channel="deportes.extremo.demo">
+    <title lang="es">Outdoor &amp; Aventura</title>
+    <desc lang="es">Travesías, montaña y competencias al aire libre.</desc>
+    <category lang="es">Deportes</category>
+  </programme>
+
+  <!-- NOTICIAS -->
+  <programme start="20261201170000 -0300" stop="20261201183000 -0300" channel="noticias.mundo.demo">
+    <title lang="es">Mundo Visión: Edición Tarde</title>
+    <desc lang="es">Panorama internacional, ciencia, tecnología y economía.</desc>
+    <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261201183000 -0300" stop="20261201200000 -0300" channel="noticias.mundo.demo">
+    <title lang="es">Informe Central</title>
+    <desc lang="es">Cobertura en vivo, móviles y entrevistas del día.</desc>
+    <category lang="es">Noticias</category>
+  </programme>
+
+  <programme start="20261201173000 -0300" stop="20261201190000 -0300" channel="noticias.crónica.demo">
+    <title lang="es">Red Central: Actualidad al Instante</title>
+    <desc lang="es">Boletín de noticias, clima y tránsito actualizado.</desc>
+    <category lang="es">Noticias</category>
+  </programme>
+  <programme start="20261201190000 -0300" stop="20261201210000 -0300" channel="noticias.crónica.demo">
+    <title lang="es">Edición Nocturna 24</title>
+    <desc lang="es">Cierre de la jornada con los temas más relevantes.</desc>
+    <category lang="es">Noticias</category>
+  </programme>
+
+</tv>
